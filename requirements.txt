@@ -1,0 +1,19 @@
+# 無人機網格航線規劃工具 - 依賴套件
+# Drone Grid Path Planner - Dependencies
+
+# 地圖顯示組件
+tkintermapview>=1.29
+
+# 圖像處理
+Pillow>=10.0.0
+
+# 網路請求（用於地圖圖磚下載）
+requests>=2.31.0
+
+# 數據處理
+numpy>=1.24.0
+
+# 可選依賴（用於更好的性能）
+# 如果安裝失敗，可以註釋掉這些行
+# shapely>=2.0.0  # 高級幾何運算
+# scipy>=1.10.0   # 科學計算
